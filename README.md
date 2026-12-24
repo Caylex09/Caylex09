@@ -26,9 +26,9 @@
 
 ## 📘 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[笔记] 妙妙 Code Golf](https://blog.cyx2009.top/archives/cp_coding_tricks/)
 - [[题解] 杂题选讲 20](https://blog.cyx2009.top/archives/potpourri_20/)
 - [[游记] NOIP 2026 游记 | 你看那凤翥龙骧凌烟阁上宝剑锋，如此壮阔时代怎甘心平庸](https://blog.cyx2009.top/archives/NOIP2026/)
 - [[闲话] 2026-11-25 鲜花 | ω = 2.25](https://blog.cyx2009.top/archives/omega2.25/)
 - [[题解] 杂题选讲 19](https://blog.cyx2009.top/archives/potpourri_19/)
-- [[题解] 时隔一年，再谈 Elegant Square](https://blog.cyx2009.top/archives/elegant_square_again/)
 <!-- BLOG-POST-LIST:END -->
